@@ -1,8 +1,10 @@
 # Donor Screens
 1.Register
+
 ![Register_UI](https://user-images.githubusercontent.com/71778072/168461142-5300d925-683c-4755-84a0-6165df221f71.png)
 
 2.Login
+
 ![login_UI](https://user-images.githubusercontent.com/71778072/168461003-47b102d7-3d6a-4e1d-a8a5-0d04f2595056.png)
 
 3.Cases(main page)
