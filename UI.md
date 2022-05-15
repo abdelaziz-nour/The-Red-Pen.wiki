@@ -13,7 +13,7 @@
 
 4.Donate
 
-![Donation_UI](https://user-images.githubusercontent.com/71778072/168461258-67379a1f-9ff3-4412-b216-f2f1cbbd07e0.png)
+![Donation_UI](https://user-images.githubusercontent.com/71778072/168472968-a508d9fe-d1a9-4fa8-994d-979027ec7dbd.png)
 
 5.History
 
